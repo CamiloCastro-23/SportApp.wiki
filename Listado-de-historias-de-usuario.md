@@ -1,7 +1,7 @@
 ### Historias de Usuario Consolidado
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
-[HU001](HU001) | Iniciar   aplicación | La empresa SoftOne, quiere que el entrenador visualice el logo y la descripción de   "En Forma" al iniciar la aplicación para reforzar la identidad de   la herramienta. Esta HU es esencial para proporcionar una introducción clara   y directa a la aplicación. | Brayan Camilo Castro Sanchez
+[HU001]| Iniciar   aplicación | La empresa SoftOne, quiere que el entrenador visualice el logo y la descripción de   "En Forma" al iniciar la aplicación para reforzar la identidad de   la herramienta. Esta HU es esencial para proporcionar una introducción clara   y directa a la aplicación. | Brayan Camilo Castro Sanchez
 [HU002](HU002) | Agregar   persona | La empresa SoftOne, quiere que el entrenador registre una nueva persona para llevar un   seguimiento de sus entrenamientos y progresos. Esta HU es crucial para   expandir la base de datos de clientes y mantener un registro detallado. | Brayan Camilo Castro Sanchez
 [HU003](HU003) | Editar información de persona | La empresa SoftOne, quiere que el entrenador   modifique la información de una persona para mantener sus datos actualizados   y corregir posibles errores. Esta HU es vital para garantizar la precisión y   actualidad de los datos. | Brayan Camilo Castro Sanchez
 [HU004](HU004) | Listar Personas | La empresa SoftOne, quiere que el entrenador visualice a las personas que esta entrenando para encontrarlas facilmente al iniciar la aplicación . Esta HU es esencial para el seguimiento personas que estan bajo su mentoría. | Brayan Camilo Castro Sanchez
