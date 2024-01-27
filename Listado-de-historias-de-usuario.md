@@ -3,9 +3,7 @@ Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 
 HU001 | Iniciar   aplicación | Como Deportista, cuando estoy realizando mi ejercicio, dado que la aplicación está en operación normal, quiero que se verifiquen y envíen mis parámetros de salud cada 5 segundos, para mantener un seguimiento de mi estado físico. Esto debe suceder en menos de 5 segundos.| Brayan Camilo Castro Sanchez
-
 HU002 | Agregar   persona | La empresa SoftOne, quiere que el entrenador registre una nueva persona para llevar un   seguimiento de sus entrenamientos y progresos. Esta HU es crucial para   expandir la base de datos de clientes y mantener un registro detallado. | Brayan Camilo Castro Sanchez
-
 HU003 | Editar información de persona | La empresa SoftOne, quiere que el entrenador   modifique la información de una persona para mantener sus datos actualizados   y corregir posibles errores. Esta HU es vital para garantizar la precisión y   actualidad de los datos. | Brayan Camilo Castro Sanchez
 HU004 | Listar Personas | La empresa SoftOne, quiere que el entrenador visualice a las personas que esta entrenando para encontrarlas facilmente al iniciar la aplicación . Esta HU es esencial para el seguimiento personas que estan bajo su mentoría. | Brayan Camilo Castro Sanchez
 HU005 | Dejar de entrenar a persona | La empresa SoftOne, quiere que el entrenador   registre la finalización del entrenamiento de una persona para tener un   control sobre las personas activas y las que ya no están en entrenamiento.   Esta HU es necesaria para mantener un registro actualizado y organizado. | Brayan Camilo Castro Sanchez
