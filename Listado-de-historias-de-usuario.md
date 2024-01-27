@@ -11,6 +11,3 @@ HU007 | Historia de Usuario para Ver Estados de Cuenta | Como entrenador, cuando
 HU008 | Historia de Usuario para la Validación del Registro de un Usuario  | Como deportista, cuando ingreso mis datos en la página de registro del portal web, dado que la aplicación está en operación normal, quiero poder recibir un mensaje de confirmación para poder validar mi registro exitoso en la aplicación. Esto debe suceder en menos de 3 segundos. |  [Hernan David Martinez Dominguez](https://github.com/Hernan-martinezd)
 HU009 | Historia de Usuario para el Perfilamiento de un Usuario | Como deportista, cuando ingreso mis datos en la página de registro del portal web, dado que la aplicación está en operación normal, quiero que se me haga un perfilamiento inicial según mis datos para poder saber cuál es mi estado de salud. Esto debe suceder en menos de 3 segundos. |  [Hernan David Martinez Dominguez](https://github.com/Hernan-martinezd)
 HU010 | Historia de Usuario para Ver lista de Deportistas Asignados | Como entrenador, cuando ingreso a la plataforma SportApp, dado que la aplicación está en operación normal, quiero poder ver una lista de los deportistas que tengo asignados para poder gestionar los deportistas que voy a entrenar. Esto debe suceder en todo momento. | [Camilo Alejandro Lesmes Leguizamo](https://github.com/lesmesl)
-
-
-AGREGAR ASR's
