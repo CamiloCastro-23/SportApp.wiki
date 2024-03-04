@@ -1,6 +1,6 @@
 ### Historias de Usuario Disponibilidad Consolidado
 | Código | Nombre | Descripción |  Responsable |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | HUS001 | Continuidad en la Grabación de Actividad | Como usuario administrador, cuando almaceno los registros de los nuevos deportistas dado que el sistema opera normalmente, quiero que solo las personas autorizadas puedan ver su contenido para respetar su privacidad. Esto debe suceder el 100% de las veces.​ |  [Camilo Castro Sanchez](https://github.com/CamiloCastro-MISO) |
 | HUS002 | Monitoreo Eficiente de Registros de Eventos | Como usuario administrador, cuando consulto del listado de usuarios registrados dado que el sistema opera normalmente, quiero que solo yo pueda crear, listar actualizar y/o eliminar usuarios para garantizar la restricción de permisos. Esto debe suceder el 100% de las veces.​ |  [Camilo Castro Sanchez](https://github.com/CamiloCastro-MISO) |
 | HUS003 | Notificación Instantánea de Indisponibilidad de la Plataforma | Como usuario administrador, cuando almaceno registros deseo tener el historial de cambios ejecutados dado que el sistema opera normalmente, quiero que todos los usuarios administradores puedan ver el histórico de acciones para garantizar el seguimiento de cambios. Esto debe suceder el 100% de las veces.​ | [Camilo Castro Sanchez](https://github.com/CamiloCastro-MISO) |
